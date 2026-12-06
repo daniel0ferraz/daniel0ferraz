@@ -16,6 +16,7 @@
 | **Levei** | Listas de compras compartilhadas em tempo real |
 | **Poupa** | Controle de gastos pessoais (evolução do Meus Gastos, de 2023) |
 | **Bagalança** | Integração do app com balança via comunicação com o dispositivo |
+| **Nivelei** | Régua de nível com calibração em 2 passos, sem anúncios, login ou internet |
 
 ### 🛠️ Stack
 
